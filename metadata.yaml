@@ -1,0 +1,38 @@
+# EDIT THESE FIELDS WITH YOUR INFORMATION
+title: "Markdown to PDF Template"
+subtitle: "Complete Guide with Package Examples"
+author:
+  - Author Name
+  - Second Author (optional)
+institute: "Your Institution"
+date: "\\today"
+
+# DOCUMENT FORMATTING
+fontsize: 12pt
+geometry: margin=1in
+
+numbersections: true
+toc: true
+toc-depth: 2
+
+link-citations: true
+colorlinks: true
+
+# PACKAGES (provides additional functionality)
+header-includes:
+  - \usepackage{lmodern}
+  - \renewcommand{\familydefault}{\sfdefault}
+  - \usepackage{mhchem}
+  - \usepackage{siunitx}
+  - \DeclareSIUnit\ppm{ppm}
+  - \usepackage{chemfig}
+  - \usepackage{float}
+  - \usepackage{booktabs}
+  - \usepackage{longtable}
+  - \usepackage{graphicx}
+  - \usepackage{subcaption}
+  - \usepackage{rotating}
+  - \usepackage{xcolor}
+  - \sisetup{separate-uncertainty=true, per-mode=symbol}
+  - \AtBeginDocument{\let\oldmaketitle\maketitle\renewcommand{\maketitle}{\oldmaketitle\newpage}}
+  - \AtBeginDocument{\let\oldtableofcontents\tableofcontents\renewcommand{\tableofcontents}{\oldtableofcontents\newpage}}
